@@ -1,3 +1,11 @@
 h1. mojomojo.org
+MojoMojo is the most complex open source Catalyst application developed to date.
 
-MojoMojo has its own wiki at "http://mojomojo.org":http://mojomojo.org/
+It is a Web2.0 wiki with AJAX live preview, hierarchical structure, tags, diffs, pluggable syntax, permissions/ACL, attachments, RSS feeds, a photo gallery, edit conflict resolution via 3-way merge, themes/skinning, localization, built-in full-text search, and a reverse index. Since it's built on top of the Perl Catalyst Web framework, MojoMojo supports any Web server, and includes its own standalone one. It also support any database backend supported by the DBIx::Class ORM, and has been successfully tested with PostgreSQL, SQLite, and MySQL.
+
+Since it's built on top of the "Perl Catalyst web framework":https://www.perl.org/about/whitepapers/perl-webframework.html, MojoMojo supports ANY web server, and includes its own standalone one. It also supports any database backend supported by the DBIx::Class ORM, and has been successfully tested with PostgreSQL, SQLite and MySQL.
+
+The code running MojoMojo is Open Source, under the Artistic License, just like Perl. The project has been running since 2005, with the first public release to CPAN in the fall of 2007, and version 1.0 released in May 2010. "Sites":http://qwikfix.co.uk/dvla-contact/ using MojoMojo include the official Catalyst and HTML::FormFu wikis, and conversion of the "Perl Foundation":http://www.perlfoundation.org/ wiki from SocialText is in progress.
+
+MojoMojo is prepackaged for Debian (libmojomojo-perl) and FreeBSD (p5-MojoMojo), and runs on Mac, Linux and Windows.
+MojoMojo has its own wiki  at "http://mojomojo.org":http://mojomojo.org/
